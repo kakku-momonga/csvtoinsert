@@ -1,0 +1,30 @@
+/* src/index.css
+ * ------------------------------------------------------------
+ * 役割：
+ * - Viteテンプレの初期CSSをリセットし、画面が変な位置に寄るのを防ぐ
+ */
+
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #f8fafc;
+}
+
+#root {
+  min-height: 100%;
+}
